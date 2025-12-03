@@ -42,7 +42,7 @@ FitGym/
 1. Download or clone this repository:
 
    ```
-   git clone https://github.com/nadeali1/FitGyme.git
+   git clone https://github.com/nadeali1/FitGym.git
    ```
 2. Open the folder and launch `index.html` in your browser.
 
